@@ -61,6 +61,7 @@ export function RestaurantFilters() {
             <SelectItem value="jakarta">Jakarta</SelectItem>
             <SelectItem value="bandung">Bandung</SelectItem>
             <SelectItem value="surabaya">Surabaya</SelectItem>
+            <SelectItem value="semarang">Semarang</SelectItem>
           </SelectContent>
         </Select>
 
